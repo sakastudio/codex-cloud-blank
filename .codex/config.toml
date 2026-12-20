@@ -1,0 +1,8 @@
+# Codex の組み込み基本指示を system.md で置き換え、skill 関連の注入を止める
+model_instructions_file = "system.md"
+
+[skills]
+include_instructions = false
+
+[skills.bundled]
+enabled = false
